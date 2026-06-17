@@ -15,7 +15,7 @@ export const metadata: Metadata = {
   description:
     "Monitor your business performance with real-time analytics, KPI tracking, and actionable insights — all in one place.",
   keywords: ["analytics", "dashboard", "SaaS", "metrics", "KPI", "revenue"],
-  authors: [{ name: "Pulse Analytics" }],
+  authors: [{ name: "Pulse" }],
   openGraph: {
     title: "Pulse Analytics — SaaS Dashboard",
     description: "Monitor your business performance with real-time analytics.",
